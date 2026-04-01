@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home_cds/std020/SoC_Design_2026_1/SoC_Design_2026/Source_Code/session4/led_control/led_control.srcs/sources_1/new/led_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module led_control
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home_cds/std020/SoC_Design_2026_1/SoC_Design_2026/Source_Code/session4/led_control/led_control.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

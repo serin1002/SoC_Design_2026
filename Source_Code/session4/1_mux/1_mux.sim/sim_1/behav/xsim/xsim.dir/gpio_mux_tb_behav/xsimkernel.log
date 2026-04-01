@@ -1,0 +1,7 @@
+Running: xsim.dir/gpio_mux_tb_behav/xsimk -simmode gui -wdb gpio_mux_tb_behav.wdb -simrunnum 0 -socket 36797
+Design successfully loaded
+Design Loading Memory Usage: 194384 KB (Peak: 194384 KB)
+Design Loading CPU Usage: 1690 ms
+Simulation completed
+Simulation Memory Usage: 276120 KB (Peak: 333652 KB)
+Simulation CPU Usage: 1690 ms
